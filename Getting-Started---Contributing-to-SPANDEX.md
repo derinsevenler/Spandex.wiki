@@ -1,4 +1,4 @@
-WELCOME TO SPANDEX >> 
+O_o WELCOME TO SPANDEX >.>  
 
 The goal of the this document is to get you set up with the development environment, so you can use and make changes to the SPANDEX code. Hooray!
 
