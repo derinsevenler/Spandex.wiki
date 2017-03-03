@@ -6,7 +6,7 @@ The four numbers are in the order that light passes through the elements:
 3. Quarter wave plate 2 (rightmost on bottom)
 4. Linear polarizer 2 (rightmost on top)
 
-**Off **(linear polarization, no extinction): 0 60 351 0
+**Off** (linear polarization, no extinction): 0 60 351 0
 
 **Circular polarization mode:** 0 15 40 60
 
