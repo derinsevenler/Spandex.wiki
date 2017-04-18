@@ -1,7 +1,5 @@
 ## How to:
-Install Spandex on a **new** computer
-
-**Update** your installation of Spandex
+[Install or update Spandex](https://github.com/derinsevenler/Spandex/wiki/Install-or-update-Spandex)
 
 Use Spandex to **run an acquisition**
 
