@@ -9,7 +9,7 @@ These instructions assume you have basic familiarity with ImageJ.
     - Bare silicon threshold: This threshold is used to remove very large bright features in the image, like bare silicon regions and/or contaminating salt or dust. It's still under development.
 
 ## Spandex Flicker
-*Use it for:* counting nanorods in a time series of images, where nanorods flicker from bright to dark as they spin around. It's operationally identical to _Spandex Stack_, so follow the same instructions for adjusting your thresholds.
+*Use it for:* counting nanorods in a time series of images, where nanorods flicker from bright to dark as they spin around. It's operationally identical to *Spandex Stack*, so follow the same instructions for adjusting your thresholds.
 
 ## Spandex Single
 *Use it for:* counting particles in a single image frame. It's also operationally almost identical to the other plugins.
